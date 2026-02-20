@@ -1,0 +1,16 @@
+{
+    "name": "notification-service",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "start:consumer": "node -e \"import('./src/index.js').then(m=>m.startAll?.())\""
+    },
+    "dependencies": {
+        "kafkajs": "^2.1.0",
+        "amqplib": "^0.10.3"
+    },
+    "engines": {
+        "node": ">=16"
+    }
+}
